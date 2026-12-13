@@ -1,5 +1,5 @@
 // Dilim Dilim: çevrimdışı çalışma. Uygulamayı güncellediğinde SURUM değerini artır.
-const SURUM = 'dilim-dilim-v21';
+const SURUM = 'dilim-dilim-v22';
 const KABUK = [
   './',
   'index.html',
